@@ -4,7 +4,7 @@
 		{
 			"id": "y81bowz",
 			"type": "frame",
-			"name": "Tela 2 (Desktop)",
+			"name": "Landingpage",
 			"preset": "custom",
 			"x": 1175,
 			"y": -41,
@@ -20,7 +20,7 @@
 				{
 					"id": "hjaep9x",
 					"type": "image",
-					"name": "fundi",
+					"name": "fundo",
 					"src": "imagens/adjasdhas.png",
 					"fit": "cover",
 					"x": 1176,
@@ -554,18 +554,18 @@
 							"filters": {}
 						},
 						{
-							"id": "8vvqppn",
+							"id": "al8zt8s",
 							"type": "text",
-							"name": "Texto 7",
-							"text": "O problema histórico",
-							"x": 1555,
-							"y": 689,
-							"w": 748,
-							"h": 60,
-							"fontSize": 63,
-							"fontWeight": 700,
-							"fontFamily": "Playfair Display",
-							"color": "#38200D",
+							"name": "Texto 8",
+							"text": "Durante o ciclo do ouro em Minas Gerais, os mineradores\nenfrentavam altos impostos, como o Quinto, a Capitação e a\nDerrama, que reduziam seus lucros e geravam insegurança\ne dívidas.",
+							"x": 1474,
+							"y": 776,
+							"w": 837,
+							"h": 40,
+							"fontSize": 24,
+							"fontWeight": 400,
+							"fontFamily": "Libre Baskerville",
+							"color": "#111111",
 							"align": "left",
 							"lineHeight": 1.25,
 							"letterSpacing": 0,
@@ -591,18 +591,18 @@
 							"filters": {}
 						},
 						{
-							"id": "al8zt8s",
+							"id": "8vvqppn",
 							"type": "text",
-							"name": "Texto 8",
-							"text": "Durante o ciclo do ouro em Minas Gerais, os mineradores\nenfrentavam altos impostos, como o Quinto, a Capitação e a\nDerrama, que reduziam seus lucros e geravam insegurança\ne dívidas.",
-							"x": 1474,
-							"y": 776,
-							"w": 837,
-							"h": 40,
-							"fontSize": 24,
-							"fontWeight": 400,
-							"fontFamily": "Libre Baskerville",
-							"color": "#111111",
+							"name": "Texto 7",
+							"text": "O problema histórico",
+							"x": 1555,
+							"y": 689,
+							"w": 748,
+							"h": 60,
+							"fontSize": 63,
+							"fontWeight": 700,
+							"fontFamily": "Playfair Display",
+							"color": "#38200D",
 							"align": "left",
 							"lineHeight": 1.25,
 							"letterSpacing": 0,
@@ -1072,7 +1072,2923 @@
 				"color": "#0D99FF",
 				"offset": 0
 			},
+			"filters": {},
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#FF000019",
+					"type": "columns",
+					"count": 12,
+					"gutter": 20,
+					"margin": 20,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0
+				}
+			]
+		},
+		{
+			"id": "4g0d942",
+			"type": "frame",
+			"name": "LandingPage (mobile)",
+			"preset": "custom",
+			"x": 2774,
+			"y": -72,
+			"w": 390,
+			"h": 802,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "tuy0okl",
+					"type": "image",
+					"name": "fundo celular.png",
+					"src": "imagens/fundo celular.png",
+					"fit": "cover",
+					"x": 2774,
+					"y": -72,
+					"w": 390,
+					"h": 802,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "yqoef3p",
+					"type": "text",
+					"name": "Texto 1 (cópia)",
+					"text": "MinasJustas",
+					"x": 2872,
+					"y": -50,
+					"w": 200,
+					"h": 40,
+					"fontSize": 32,
+					"fontWeight": 400,
+					"fontFamily": "Abril Fatface",
+					"color": "#F2D49B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "avorqx4",
+					"type": "text",
+					"name": "Texto 6 (cópia)",
+					"text": "Organize sua mineração e entenda os impostos da Coroa.",
+					"x": 2820,
+					"y": 45,
+					"w": 260,
+					"h": 150,
+					"fontSize": 30,
+					"fontWeight": 700,
+					"fontFamily": "Segoe UI",
+					"color": "#F2D49B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "r2xugkv",
+					"type": "group",
+					"name": "Botão entrar",
+					"x": 2831,
+					"y": 277,
+					"w": 271,
+					"h": 46,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "x4myab5",
+							"type": "rect",
+							"name": "Retângulo 5",
+							"x": 2831,
+							"y": 277,
+							"w": 271,
+							"h": 46,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#111111",
+							"strokeWidth": 0,
+							"radius": 10,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": [
+								{
+									"id": "legacy-fill-x4myab5",
+									"type": "solid",
+									"color": "#f09714",
+									"opacity": 1,
+									"visible": true,
+									"blend": ""
+								}
+							]
+						},
+						{
+							"id": "lbeolvu",
+							"type": "text",
+							"name": "Texto 5 (cópia)",
+							"text": "Entrar na conta",
+							"x": 2910,
+							"y": 285,
+							"w": 177,
+							"h": 21,
+							"fontSize": 21,
+							"fontWeight": 400,
+							"fontFamily": "Abril Fatface",
+							"color": "#FFFFFF",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "dvkrt65",
+							"type": "image",
+							"name": "image-removebg-preview (3).png",
+							"src": "imagens/image-removebg-preview (3).png",
+							"fit": "cover",
+							"x": 2849,
+							"y": 281,
+							"w": 41,
+							"h": 34,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "cr3ocd9",
+					"type": "image",
+					"name": "Pergaminho_Antigo_com_Selo_de_Cera-removebg-preview.png (cópia)",
+					"src": "imagens/Pergaminho_Antigo_com_Selo_de_Cera-removebg-preview.png",
+					"fit": "cover",
+					"x": 2790,
+					"y": 336,
+					"w": 355,
+					"h": 140,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "eap77wf",
+					"type": "text",
+					"name": "Texto 8 (cópia)",
+					"text": "Durante o ciclo do ouro em Minas Gerais, os mineradores\nenfrentavam altos impostos, como o Quinto, a Capitação e a\nDerrama, que reduziam seus lucros e geravam insegurança\ne dívidas.",
+					"x": 2802,
+					"y": 392,
+					"w": 309,
+					"h": 40,
+					"fontSize": 9,
+					"fontWeight": 400,
+					"fontFamily": "Libre Baskerville",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "hoz7117",
+					"type": "text",
+					"name": "Texto 9 (cópia)",
+					"text": "Nossa proposta",
+					"x": 2857,
+					"y": 478,
+					"w": 221,
+					"h": 38,
+					"fontSize": 30,
+					"fontWeight": 700,
+					"fontFamily": "Playfair Display",
+					"color": "#E5A53B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "e5i7pey",
+					"type": "group",
+					"name": "Controle de produção",
+					"x": 2783,
+					"y": 578,
+					"w": 143,
+					"h": 87,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "fpsreg8",
+							"type": "image",
+							"name": "moeda (cópia)",
+							"src": "imagens/image-removebg-preview.png",
+							"fit": "cover",
+							"x": 2783,
+							"y": 578,
+							"w": 38,
+							"h": 42,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "xl6fssg",
+							"type": "text",
+							"name": "Texto 25",
+							"text": "Controle de produção",
+							"x": 2823,
+							"y": 583,
+							"w": 103,
+							"h": 40,
+							"fontSize": 13,
+							"fontWeight": 700,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "noiyz9v",
+							"type": "text",
+							"name": "Texto 28",
+							"text": "Organize a quantidade de ouro extraída",
+							"x": 2792,
+							"y": 625,
+							"w": 103,
+							"h": 40,
+							"fontSize": 9,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "piwyu9e",
+					"type": "group",
+					"name": "Cálculo de impstos",
+					"x": 2902,
+					"y": 581,
+					"w": 125,
+					"h": 84,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "d6py67e",
+							"type": "image",
+							"name": "balança (cópia)",
+							"src": "imagens/image-removebg-preview (1).png",
+							"fit": "cover",
+							"x": 2902,
+							"y": 581,
+							"w": 44,
+							"h": 37,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "ksf2h1u",
+							"type": "text",
+							"name": "Texto 25 (cópia)",
+							"text": "Cálculo de impostos",
+							"x": 2949,
+							"y": 584,
+							"w": 78,
+							"h": 40,
+							"fontSize": 13,
+							"fontWeight": 700,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "cb81dax",
+							"type": "text",
+							"name": "Texto 28 (cópia)",
+							"text": "Entenda quanto será cobrado pela Coroa.",
+							"x": 2913,
+							"y": 625,
+							"w": 103,
+							"h": 40,
+							"fontSize": 9,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "sj1s0wy",
+					"type": "group",
+					"name": "Planejamento financeiro",
+					"x": 3021,
+					"y": 579,
+					"w": 153,
+					"h": 86,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "3fxpm6o",
+							"type": "image",
+							"name": "grafico (cópia)",
+							"src": "imagens/image-removebg-preview (2).png",
+							"fit": "cover",
+							"x": 3021,
+							"y": 579,
+							"w": 47,
+							"h": 42,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "p1l1qtq",
+							"type": "text",
+							"name": "Texto 25 (cópia) (cópia)",
+							"text": "Planejamento financeiro",
+							"x": 3071,
+							"y": 585,
+							"w": 103,
+							"h": 40,
+							"fontSize": 13,
+							"fontWeight": 700,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "jdroxis",
+							"type": "text",
+							"name": "Texto 28 (cópia) (cópia)",
+							"text": "Tenha uma visão clara dos seus ganhos.",
+							"x": 3029,
+							"y": 625,
+							"w": 103,
+							"h": 40,
+							"fontSize": 9,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#FF000052",
+					"type": "columns",
+					"count": 9,
+					"gutter": 16,
+					"margin": 16,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0
+				},
+				{
+					"visible": true,
+					"color": "#FF000019",
+					"type": "rows",
+					"count": 20,
+					"gutter": 16,
+					"margin": 16,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0
+				}
+			]
+		},
+		{
+			"id": "4rz9kks",
+			"type": "frame",
+			"name": "Login",
+			"preset": "custom",
+			"x": 3224,
+			"y": -72,
+			"w": 390,
+			"h": 802,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "bx6f7ff",
+					"type": "image",
+					"name": "fundo celular.png",
+					"src": "imagens/fundo celular.png",
+					"fit": "cover",
+					"x": 3224,
+					"y": -72,
+					"w": 390,
+					"h": 802,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "6p53w7i",
+					"type": "text",
+					"name": "Texto 1 (cópia)",
+					"text": "MinasJustas",
+					"x": 3322,
+					"y": 166,
+					"w": 200,
+					"h": 40,
+					"fontSize": 32,
+					"fontWeight": 400,
+					"fontFamily": "Abril Fatface",
+					"color": "#F2D49B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "kp4vabu",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia)",
+					"text": "Acesse sua conta",
+					"x": 3353,
+					"y": 207,
+					"w": 114,
+					"h": 22,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Abril Fatface",
+					"color": "#F2D49B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "o3l0409",
+					"type": "group",
+					"name": "Campo login",
+					"x": 3281,
+					"y": 280,
+					"w": 271,
+					"h": 46,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "zsy1vne",
+							"type": "rect",
+							"name": "Retângulo 5",
+							"x": 3281,
+							"y": 280,
+							"w": 271,
+							"h": 46,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#F09714",
+							"strokeWidth": 3,
+							"radius": 10,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "5y49uuo",
+							"type": "text",
+							"name": "Texto 5 (cópia)",
+							"text": "E-mail",
+							"x": 3341,
+							"y": 293,
+							"w": 47,
+							"h": 21,
+							"fontSize": 14,
+							"fontWeight": 400,
+							"fontFamily": "Abril Fatface",
+							"color": "#FFFFFF",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "c8rzv55",
+							"type": "image",
+							"name": "image-removebg-preview (4).png",
+							"src": "imagens/image-removebg-preview (4).png",
+							"fit": "cover",
+							"x": 3301,
+							"y": 287,
+							"w": 30,
+							"h": 28,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "5wk9kls",
+					"type": "group",
+					"name": "Campo senha",
+					"x": 3281,
+					"y": 335,
+					"w": 271,
+					"h": 46,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "e3k195w",
+							"type": "image",
+							"name": "image-removebg-preview (5).png",
+							"src": "imagens/image-removebg-preview (5).png",
+							"fit": "cover",
+							"x": 3300,
+							"y": 344,
+							"w": 27,
+							"h": 27,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "8lo160s",
+							"type": "rect",
+							"name": "Retângulo 5",
+							"x": 3281,
+							"y": 335,
+							"w": 271,
+							"h": 46,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#F09714",
+							"strokeWidth": 3,
+							"radius": 10,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "ooa7uu6",
+							"type": "text",
+							"name": "Texto 5 (cópia)",
+							"text": "Senha\n",
+							"x": 3341,
+							"y": 348,
+							"w": 47,
+							"h": 21,
+							"fontSize": 14,
+							"fontWeight": 400,
+							"fontFamily": "Abril Fatface",
+							"color": "#FFFFFF",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "cthg0do",
+					"type": "group",
+					"name": "Botão entrar",
+					"x": 3280,
+					"y": 400,
+					"w": 269,
+					"h": 44,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "x2dilgm",
+							"type": "rect",
+							"name": "Retângulo 8",
+							"x": 3280,
+							"y": 400,
+							"w": 269,
+							"h": 43,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#111111",
+							"strokeWidth": 0,
+							"radius": 8,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": [
+								{
+									"id": "legacy-fill-x2dilgm",
+									"type": "solid",
+									"color": {
+										"var": "8j65ri3"
+									},
+									"opacity": 1,
+									"visible": true,
+									"blend": ""
+								}
+							]
+						},
+						{
+							"id": "bldhcwn",
+							"type": "text",
+							"name": "Texto 36",
+							"text": "Entrar",
+							"x": 3371,
+							"y": 404,
+							"w": 86,
+							"h": 40,
+							"fontSize": 24,
+							"fontWeight": 400,
+							"fontFamily": "Abril Fatface",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "dbspanq",
+					"type": "group",
+					"name": "Botão entrar (cópia)",
+					"x": 3280,
+					"y": 456,
+					"w": 269,
+					"h": 43,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "aevydcd",
+							"type": "rect",
+							"name": "Retângulo 8",
+							"x": 3280,
+							"y": 456,
+							"w": 269,
+							"h": 43,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": {
+								"var": "8j65ri3"
+							},
+							"strokeWidth": 3,
+							"radius": 8,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "zazbrla",
+							"type": "text",
+							"name": "Texto 36",
+							"text": "Criar conta",
+							"x": 3346,
+							"y": 459,
+							"w": 151,
+							"h": 40,
+							"fontSize": 24,
+							"fontWeight": 400,
+							"fontFamily": "Abril Fatface",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#FF000052",
+					"type": "columns",
+					"count": 9,
+					"gutter": 16,
+					"margin": 16,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0
+				},
+				{
+					"visible": true,
+					"color": "#FF000019",
+					"type": "rows",
+					"count": 20,
+					"gutter": 16,
+					"margin": 16,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0
+				}
+			]
+		},
+		{
+			"id": "r5qfasd",
+			"type": "text",
+			"name": "Texto 7 (cópia)",
+			"text": "O problema histórico",
+			"x": 2821,
+			"y": 358,
+			"w": 260,
+			"h": 60,
+			"fontSize": 25,
+			"fontWeight": 700,
+			"fontFamily": "Playfair Display",
+			"color": "#38200D",
+			"align": "left",
+			"lineHeight": 1.25,
+			"letterSpacing": 0,
+			"fill": "transparent",
+			"opacity": 1,
+			"rotation": 0,
+			"visible": true,
+			"locked": false,
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"textShadows": [],
+			"filters": {}
+		},
+		{
+			"id": "r0a55o3",
+			"type": "frame",
+			"name": "Tela 4 (Mobile)",
+			"preset": "custom",
+			"x": 3662,
+			"y": -82,
+			"w": 390,
+			"h": 800,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "l1jr8u2",
+					"type": "image",
+					"name": "fundo-home-celular.png",
+					"src": "imagens/fundo-home-celular.png",
+					"fit": "cover",
+					"x": 3652,
+					"y": -124,
+					"w": 405,
+					"h": 844,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-image-l1jr8u2",
+							"type": "image",
+							"opacity": 1,
+							"visible": true,
+							"blend": "",
+							"image": {
+								"src": "imagens/fundo-home-celular.png",
+								"mode": "crop",
+								"position": "center",
+								"transform": {
+									"x": 4,
+									"y": 0,
+									"w": 475,
+									"h": 844
+								},
+								"adjustments": {}
+							}
+						},
+						{
+							"id": "legacy-fill-l1jr8u2",
+							"type": "solid",
+							"color": "transparent",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					],
+					"imageTransform": {
+						"x": 4,
+						"y": 0,
+						"w": 475,
+						"h": 844
+					}
+				},
+				{
+					"id": "ll9fpf3",
+					"type": "group",
+					"name": "Calculadora",
+					"x": 3671,
+					"y": 164,
+					"w": 371,
+					"h": 299,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "29o67x2",
+							"type": "image",
+							"name": "fundo-calculadora.png",
+							"src": "imagens/fundo-calculadora.png",
+							"fit": "cover",
+							"x": 3671,
+							"y": 164,
+							"w": 371,
+							"h": 299,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "5pj0p1p",
+							"type": "group",
+							"name": "Ouro",
+							"x": 3725,
+							"y": 236,
+							"w": 259,
+							"h": 35,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "wkdvdh6",
+									"type": "rect",
+									"name": "Retângulo 10",
+									"x": 3725,
+									"y": 236,
+									"w": 259,
+									"h": 35,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-wkdvdh6",
+											"type": "solid",
+											"color": "#3d1b04",
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "ni9vbcf",
+									"type": "rect",
+									"name": "Retângulo 11",
+									"x": 3882,
+									"y": 241,
+									"w": 84,
+									"h": 23,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": {
+										"var": "1mjlyxw"
+									},
+									"strokeWidth": 1,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": []
+								},
+								{
+									"id": "63j8v7p",
+									"type": "text",
+									"name": "Texto 37",
+									"text": "500",
+									"x": 3891,
+									"y": 246,
+									"w": 33,
+									"h": 12,
+									"fontSize": 11,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "1zsv48s",
+									"type": "image",
+									"name": "ouro",
+									"src": "imagens/image-removebg-preview (6).png",
+									"fit": "cover",
+									"x": 3736,
+									"y": 243,
+									"w": 32,
+									"h": 23,
+									"radius": 0,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {}
+								},
+								{
+									"id": "0x5ltdb",
+									"type": "text",
+									"name": "Texto 38",
+									"text": "Ouro extraído (g)",
+									"x": 3773,
+									"y": 246,
+									"w": 98,
+									"h": 21,
+									"fontSize": 12,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "u789om5",
+							"type": "group",
+							"name": "Custo",
+							"x": 3725,
+							"y": 276,
+							"w": 259,
+							"h": 35,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "4pp1hi2",
+									"type": "rect",
+									"name": "Retângulo 10",
+									"x": 3725,
+									"y": 276,
+									"w": 259,
+									"h": 35,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-wkdvdh6",
+											"type": "solid",
+											"color": "#3d1b04",
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "z27wuk3",
+									"type": "rect",
+									"name": "Retângulo 11",
+									"x": 3882,
+									"y": 281,
+									"w": 84,
+									"h": 23,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": {
+										"var": "1mjlyxw"
+									},
+									"strokeWidth": 1,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": []
+								},
+								{
+									"id": "jmfkr0r",
+									"type": "text",
+									"name": "Texto 37",
+									"text": "100",
+									"x": 3891,
+									"y": 286,
+									"w": 33,
+									"h": 12,
+									"fontSize": 11,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "cf2f80g",
+									"type": "text",
+									"name": "Texto 38",
+									"text": "Custo (g)",
+									"x": 3773,
+									"y": 286,
+									"w": 98,
+									"h": 21,
+									"fontSize": 12,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "1225gzm",
+									"type": "image",
+									"name": "image-removebg-preview (7).png",
+									"src": "imagens/image-removebg-preview (7).png",
+									"fit": "cover",
+									"x": 3732,
+									"y": 276,
+									"w": 36,
+									"h": 35,
+									"radius": 0,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "kitvrdc",
+							"type": "group",
+							"name": "Imposto",
+							"x": 3715,
+							"y": 330,
+							"w": 127,
+							"h": 57,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "47xndfs",
+									"type": "rect",
+									"name": "Retângulo 14",
+									"x": 3715,
+									"y": 330,
+									"w": 127,
+									"h": 57,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-47xndfs",
+											"type": "solid",
+											"color": "#3d1b04",
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "1pywg3n",
+									"type": "rect",
+									"name": "Retângulo 15",
+									"x": 3725,
+									"y": 361,
+									"w": 106,
+									"h": 19,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-1pywg3n",
+											"type": "solid",
+											"color": {
+												"var": "8j65ri3"
+											},
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "j503jnd",
+									"type": "text",
+									"name": "Texto 41",
+									"text": "Imposto do Quinto\n(20%)",
+									"x": 3753,
+									"y": 334,
+									"w": 77,
+									"h": 26,
+									"fontSize": 8,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "admsyle",
+									"type": "text",
+									"name": "Texto 42",
+									"text": "100 g",
+									"x": 3758,
+									"y": 360,
+									"w": 40,
+									"h": 21,
+									"fontSize": 15,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": "#3D1B04",
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "mfyfqon",
+									"type": "image",
+									"name": "image-removebg-preview (8).png",
+									"src": "imagens/image-removebg-preview (8).png",
+									"fit": "cover",
+									"x": 3723,
+									"y": 334,
+									"w": 26,
+									"h": 22,
+									"radius": 0,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "l8ac9kf",
+							"type": "group",
+							"name": "Lucro",
+							"x": 3874,
+							"y": 330,
+							"w": 127,
+							"h": 57,
+							"opacity": 1,
+							"visible": true,
+							"locked": false,
+							"children": [
+								{
+									"id": "wuhj2r7",
+									"type": "rect",
+									"name": "Retângulo 14",
+									"x": 3874,
+									"y": 330,
+									"w": 127,
+									"h": 57,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-47xndfs",
+											"type": "solid",
+											"color": "#3d1b04",
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "twq24gq",
+									"type": "rect",
+									"name": "Retângulo 15",
+									"x": 3884,
+									"y": 361,
+									"w": 106,
+									"h": 19,
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"fill": "#D9D9D9",
+									"stroke": "#111111",
+									"strokeWidth": 0,
+									"radius": 5,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"filters": {},
+									"fills": [
+										{
+											"id": "legacy-fill-1pywg3n",
+											"type": "solid",
+											"color": {
+												"var": "8j65ri3"
+											},
+											"opacity": 1,
+											"visible": true,
+											"blend": ""
+										}
+									]
+								},
+								{
+									"id": "u2kptw0",
+									"type": "text",
+									"name": "Texto 42",
+									"text": "100 g",
+									"x": 3917,
+									"y": 360,
+									"w": 40,
+									"h": 21,
+									"fontSize": 15,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": "#3D1B04",
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								},
+								{
+									"id": "xdxuoqk",
+									"type": "text",
+									"name": "Texto 41",
+									"text": "Lucro estimado",
+									"x": 3912,
+									"y": 338,
+									"w": 77,
+									"h": 26,
+									"fontSize": 10,
+									"fontWeight": 400,
+									"fontFamily": "Playfair Display",
+									"color": {
+										"var": "1mjlyxw"
+									},
+									"align": "left",
+									"lineHeight": 1.25,
+									"letterSpacing": 0,
+									"fill": "transparent",
+									"opacity": 1,
+									"rotation": 0,
+									"visible": true,
+									"locked": false,
+									"padding": [
+										0,
+										0,
+										0,
+										0
+									],
+									"shadows": [],
+									"outline": {
+										"width": 0,
+										"style": "solid",
+										"color": "#0D99FF",
+										"offset": 0
+									},
+									"textShadows": [],
+									"filters": {}
+								}
+							],
+							"filters": {}
+						},
+						{
+							"id": "hwn5clv",
+							"type": "rect",
+							"name": "Retângulo 18",
+							"x": 3715,
+							"y": 403,
+							"w": 286,
+							"h": 29,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#111111",
+							"strokeWidth": 0,
+							"radius": 5,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": [
+								{
+									"id": "legacy-fill-hwn5clv",
+									"type": "solid",
+									"color": {
+										"var": "8j65ri3"
+									},
+									"opacity": 1,
+									"visible": true,
+									"blend": ""
+								}
+							]
+						},
+						{
+							"id": "gzj7vlm",
+							"type": "text",
+							"name": "Texto 45",
+							"text": "Calcular",
+							"x": 3805,
+							"y": 401,
+							"w": 101,
+							"h": 40,
+							"fontSize": 24,
+							"fontWeight": 600,
+							"fontFamily": "Playfair Display",
+							"color": "#3D1B04",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "a4dqriv",
+							"type": "text",
+							"name": "Texto 46",
+							"text": "Calculadora de Mineração",
+							"x": 3740,
+							"y": 195,
+							"w": 236,
+							"h": 40,
+							"fontSize": 19,
+							"fontWeight": 700,
+							"fontFamily": "Playfair Display",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "mqhbfw0",
+					"type": "text",
+					"name": "Texto 47",
+					"text": "Bem-vindo, minerador",
+					"x": 3725,
+					"y": 94,
+					"w": 272,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 700,
+					"fontFamily": "Playfair Display",
+					"color": {
+						"var": "1mjlyxw"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "8ajxcv6",
+					"type": "text",
+					"name": "Texto 48",
+					"text": "Controle sua produção e seus impostos com praticidade.",
+					"x": 3704,
+					"y": 127,
+					"w": 312,
+					"h": 40,
+					"fontSize": 12,
+					"fontWeight": 400,
+					"fontFamily": "Playfair Display",
+					"color": {
+						"var": "1mjlyxw"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "vuila16",
+					"type": "text",
+					"name": "Texto 1 (cópia) (cópia)",
+					"text": "MinasJustas",
+					"x": 3756,
+					"y": -4,
+					"w": 200,
+					"h": 40,
+					"fontSize": 32,
+					"fontWeight": 400,
+					"fontFamily": "Abril Fatface",
+					"color": "#F2D49B",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "chli1jy",
+					"type": "group",
+					"name": "Produção (cópia)",
+					"x": 3664,
+					"y": 517,
+					"w": 126,
+					"h": 78,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "sl3vmel",
+							"type": "rect",
+							"name": "Retângulo 19",
+							"x": 3664,
+							"y": 517,
+							"w": 126,
+							"h": 78,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": {
+								"var": "8j65ri3"
+							},
+							"strokeWidth": 2,
+							"radius": 5,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "pz35apo",
+							"type": "text",
+							"name": "Texto 50",
+							"text": "Produção registrada",
+							"x": 3710,
+							"y": 528,
+							"w": 67,
+							"h": 32,
+							"fontSize": 12,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "ov22rr7",
+							"type": "image",
+							"name": "ouro (cópia)",
+							"src": "imagens/image-removebg-preview (6).png",
+							"fit": "cover",
+							"x": 3672,
+							"y": 533,
+							"w": 32,
+							"h": 23,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "jyczqp5",
+							"type": "text",
+							"name": "Texto 51",
+							"text": "5.000 g",
+							"x": 3694,
+							"y": 563,
+							"w": 78,
+							"h": 26,
+							"fontSize": 20,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "tgysbgb",
+					"type": "group",
+					"name": "Imposto",
+					"x": 3794,
+					"y": 517,
+					"w": 126,
+					"h": 78,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "wybcjy1",
+							"type": "rect",
+							"name": "Retângulo 19",
+							"x": 3794,
+							"y": 517,
+							"w": 126,
+							"h": 78,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": {
+								"var": "8j65ri3"
+							},
+							"strokeWidth": 2,
+							"radius": 5,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "xxpfnj7",
+							"type": "text",
+							"name": "Texto 50",
+							"text": "Impostos",
+							"x": 3840,
+							"y": 535,
+							"w": 67,
+							"h": 21,
+							"fontSize": 14,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "906istk",
+							"type": "text",
+							"name": "Texto 51",
+							"text": "1.000 g",
+							"x": 3824,
+							"y": 563,
+							"w": 78,
+							"h": 26,
+							"fontSize": 20,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "xbxz981",
+							"type": "image",
+							"name": "image-removebg-preview (8).png (cópia)",
+							"src": "imagens/image-removebg-preview (8).png",
+							"fit": "cover",
+							"x": 3805,
+							"y": 529,
+							"w": 29,
+							"h": 27,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "63mimzk",
+					"type": "group",
+					"name": "Saldo",
+					"x": 3924,
+					"y": 517,
+					"w": 126,
+					"h": 78,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "hz2wq2t",
+							"type": "rect",
+							"name": "Retângulo 19",
+							"x": 3924,
+							"y": 517,
+							"w": 126,
+							"h": 78,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": {
+								"var": "8j65ri3"
+							},
+							"strokeWidth": 2,
+							"radius": 5,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "txo9b7q",
+							"type": "text",
+							"name": "Texto 50",
+							"text": "Saldo\n",
+							"x": 3970,
+							"y": 535,
+							"w": 67,
+							"h": 21,
+							"fontSize": 14,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "gcidtlv",
+							"type": "text",
+							"name": "Texto 51",
+							"text": "1.000 g",
+							"x": 3954,
+							"y": 563,
+							"w": 78,
+							"h": 26,
+							"fontSize": 20,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": {
+								"var": "1mjlyxw"
+							},
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "14759zp",
+							"type": "image",
+							"name": "image-removebg-preview (2).png",
+							"src": "imagens/image-removebg-preview (2).png",
+							"fit": "cover",
+							"x": 3931,
+							"y": 532,
+							"w": 31,
+							"h": 26,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
 			"filters": {}
 		}
-	]
+	],
+	"variables": {
+		"colors": [
+			{
+				"id": "1mjlyxw",
+				"name": "Texto",
+				"value": "#f2d49b"
+			},
+			{
+				"id": "a7tsoe1",
+				"name": "Pergaminho texto",
+				"value": "#38200d"
+			},
+			{
+				"id": "8j65ri3",
+				"name": "Proposta",
+				"value": "#e5a53b"
+			}
+		],
+		"numbers": []
+	}
 }
